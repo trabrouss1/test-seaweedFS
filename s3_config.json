@@ -1,0 +1,20 @@
+{
+  "identities": [
+    {
+      "name": "USR_PROD_2026_XYZ",
+      "credentials": [
+        {
+          "accessKey": "USR_PROD_2026_XYZ",
+          "secretKey": "GénérerUnMotDePasseTrésLongIciPourLaSécurité"
+        }
+      ],
+      "actions": [
+        "Admin",
+        "Read",
+        "List",
+        "Tagging",
+        "Write"
+      ]
+    }
+  ]
+}

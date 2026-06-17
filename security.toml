@@ -1,0 +1,9 @@
+[jwt.signing]
+key = "METTRE_ICI_UN_SECRET_TRES_LONG_ET_COMPLEXE_PROD_2026"
+
+[jwt.filer_signing]
+key = "UN_AUTRE_SECRET_TRES_LONG_POUR_LE_FILER"
+
+# On active la vérification partout
+[basic.master]
+# Optionnel : vous pouvez aussi bloquer le master par mot de passe si besoin
